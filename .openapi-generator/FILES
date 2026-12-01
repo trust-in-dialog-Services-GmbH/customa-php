@@ -96,6 +96,8 @@ docs/Model/ReceiptV4Patch.md
 docs/Model/Salutation.md
 docs/Model/SearchRequest.md
 docs/Model/Segment.md
+docs/Model/SegmentCalculation.md
+docs/Model/SegmentCalculationList.md
 docs/Model/SegmentCondition.md
 docs/Model/SegmentDefinition.md
 docs/Model/SegmentGroupsV4.md
@@ -233,6 +235,8 @@ lib/Model/ReceiptV4Patch.php
 lib/Model/Salutation.php
 lib/Model/SearchRequest.php
 lib/Model/Segment.php
+lib/Model/SegmentCalculation.php
+lib/Model/SegmentCalculationList.php
 lib/Model/SegmentCondition.php
 lib/Model/SegmentDefinition.php
 lib/Model/SegmentGroupsV4.php
@@ -365,6 +369,8 @@ test/Model/ReceiptV4PatchTest.php
 test/Model/ReceiptV4Test.php
 test/Model/SalutationTest.php
 test/Model/SearchRequestTest.php
+test/Model/SegmentCalculationListTest.php
+test/Model/SegmentCalculationTest.php
 test/Model/SegmentConditionTest.php
 test/Model/SegmentDefinitionTest.php
 test/Model/SegmentGroupsV4Test.php
